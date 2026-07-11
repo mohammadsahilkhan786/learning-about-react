@@ -1,0 +1,40 @@
+/* Header */
+.header {
+  background-color: #e6d6d3;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+  margin:0;
+}
+
+/* Logo */
+.logo {
+  font-size: 40px;
+  font-weight: bold;
+  color: #3d2b7d;
+}
+
+/* Navigation */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+/* Links */
+.nav-links a {
+  text-decoration: none; /* Removes underline */
+  color: #3d2b7d;
+  font-size: 26px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+/* Hover */
+.nav-links a:hover {
+  color: #6a3fc8;
+  text-decoration: none; /* Keep underline hidden */
+}
